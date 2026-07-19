@@ -1,0 +1,21 @@
+# Node
+backend/node_modules/
+backend/notes.db
+
+# Flutter/Dart
+frontend/.dart_tool/
+frontend/.flutter-plugins*
+frontend/.packages
+frontend/build/
+frontend/android/
+frontend/ios/
+frontend/linux/
+frontend/macos/
+frontend/windows/
+frontend/web/
+frontend/test/
+frontend/*.iml
+frontend/analysis_options.yaml
+
+# OS
+.DS_Store
